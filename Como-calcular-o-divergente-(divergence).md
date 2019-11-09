@@ -12,7 +12,7 @@ syms x y z
 V = [3*x; 2*y; z];
 
 % Calulo do divergente, armazenado na variável div
-div = sym_divergence(V, [rho phi z], 'cartesian');
+div = sym_divergence(V, [x y z], 'cartesian');
 ```
 
 ## Em coordenadas cilíndricas
@@ -24,7 +24,7 @@ syms rho phi z
 V = [rho^2; cos(phi); 0];
 
 % Calulo do divergente, armazenado na variável div
-div = sym_divergence(V, [r theta phi], 'cylindrical')
+div = sym_divergence(V, [rho phi z ], 'cylindrical')
 ```
 
 ## Em coordenadas esféricas
@@ -36,5 +36,5 @@ syms r theta phi
 V = [r^(1/2), 0, 0];
 
 % Calulo do divergente, armazenado na variável div
-div = sym_divergence(V, [x y z], 'spherical')
+div = sym_divergence(V, [r theta phi], 'spherical')
 ```
