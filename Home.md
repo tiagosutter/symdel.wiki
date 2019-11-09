@@ -1,6 +1,6 @@
 # symdel
 
-Caso esteja a procura de instruções de como instalar visite a página: [Como fazer a instalação](https://github.com/tiagosutter/symdel/wiki/Instala%C3%A7%C3%A3o)
+Caso esteja a procura de instruções de como instalar visite a página: [Como fazer a instalação](https://github.com/tiagosutter/symdel/wiki/Instala%C3%A7%C3%A3o-como-toolbox)
 
 ## Declaração de vetores
 As funções divergente e rotacional operam sobre vetores, por isso é importante saber declara-los no MATLAB para o uso correto das funções.
