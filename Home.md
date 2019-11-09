@@ -2,8 +2,30 @@
 
 * Instalação
 
-* Como calcular o gradiente (gradient)
+## Declaração de vetores
+As funções divergente e rotacional operam sobre vetores, por isso é importante saber declara-los no MATLAB para o uso correto das funções.
 
-* Como calcular o divergente (divergence)
+Suponha o seguinte vetor
 
-* Como calcular o rotacional (curl)
+![vetor_exemplo](https://raw.githubusercontent.com/tiagosutter/symdel/master/vetor_exemplo.gif)
+
+Para declarar o mesmo vetor no MATLAB pode ser utilizado umas das opções abaixo
+
+`vetor = [2*x 3*y 4*z] % Vetor linha`
+
+`vetor = [2*x, 3*y, 4*z] % Vetor linha`
+
+`vetor = [2*x; 3*y; 4*z] % Vetor coluna`
+
+As posições do vetor representam `x, y, z` respectivamente.
+Para os propósitos das funções fornecidas por essa biblioteca a escolha de vetor linha ou vetor coluna é indiferente, ficando a critério do usuário.
+
+## Mais links:
+
+### [Como fazer a instalação](https://github.com/tiagosutter/symdel/wiki/Instala%C3%A7%C3%A3o)
+
+### [Como calcular o gradiente (gradient)](https://github.com/tiagosutter/symdel/wiki/Como-calcular-o-gradiente-(gradient))
+
+### [Como calcular o divergente (divergence)](https://github.com/tiagosutter/symdel/wiki/Como-calcular-o-divergente-(divergence))
+
+### [Como calcular o rotacional (curl)](https://github.com/tiagosutter/symdel/wiki/Como-calcular-o-rotacional-(curl))
