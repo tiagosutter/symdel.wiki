@@ -1,3 +1,7 @@
+Os símbolos podem ter qualquer nome, eles devem ser passados para a função `sym_gradient` no segundo argumento.
+Então para o caso onde os símbolos usados para o sistema **esférico** são, por exemplo, `r`, `t` (ao invés de theta) e `fi` (ao invés de phi), a função deve ser chamada como `sym_gradient(V, [r t fi], 'spherical')`
+
+> Embora a escolha de nomes das variáveis seja algo pessoal é recomendável a utilização de nomes que façam sentido.
 
 ## Em coordenadas cartesianas
 ```Matlab
