@@ -1,0 +1,1 @@
+* [Página inicial](https://github.com/tiagosutter/symdel/wiki)
