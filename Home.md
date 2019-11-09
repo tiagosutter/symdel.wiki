@@ -11,7 +11,7 @@ Suponha o seguinte vetor
 
 Para declarar o mesmo vetor no MATLAB pode ser utilizado umas das opções abaixo
 
-`vetor = [2*x 3*y 4*z]  % Vetor linha`
+`vetor = [2*x 3*y 4*z]   % Vetor linha`
 
 `vetor = [2*x, 3*y, 4*z] % Vetor linha`
 
