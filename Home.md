@@ -22,7 +22,7 @@ Para os propósitos das funções fornecidas por essa biblioteca a escolha de ve
 
 ## Mais links:
 
-### [Como fazer a instalação](https://github.com/tiagosutter/symdel/wiki/Instala%C3%A7%C3%A3o)
+### [Como fazer a instalação](https://github.com/tiagosutter/symdel/wiki/Instala%C3%A7%C3%A3o-como-toolbox)
 
 ### [Como calcular o gradiente (gradient)](https://github.com/tiagosutter/symdel/wiki/Como-calcular-o-gradiente-(gradient))
 
