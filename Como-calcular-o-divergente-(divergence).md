@@ -11,7 +11,7 @@ syms x y z
 % Campo vetorial
 V = [3*x; 2*y; z];
 
-% Calulo do divergente, armazenado na variável div
+% Calcula o divergente, armazenado-o na variável div
 div = sym_divergence(V, [x y z], 'cartesian');
 ```
 
@@ -23,7 +23,7 @@ syms rho phi z
 % Campo vetorial
 V = [rho^2; cos(phi); 0];
 
-% Calulo do divergente, armazenado na variável div
+% Calcula o divergente, armazenado-o na variável div
 div = sym_divergence(V, [rho phi z ], 'cylindrical')
 ```
 
@@ -35,6 +35,6 @@ syms r theta phi
 % Campo vetorial
 V = [r^(1/2), 0, 0];
 
-% Calulo do divergente, armazenado na variável div
+% Calcula o divergente, armazenado-o na variável div
 div = sym_divergence(V, [r theta phi], 'spherical')
 ```
