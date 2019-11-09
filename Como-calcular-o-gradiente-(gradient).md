@@ -1,4 +1,3 @@
-# Como calcular o gradiente (gradient)
 
 ## Em coordenadas cartesianas
 
