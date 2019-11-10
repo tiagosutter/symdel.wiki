@@ -17,7 +17,7 @@ Para declarar o mesmo vetor no MATLAB pode ser utilizado umas das opções abaix
 
 `vetor = [2*x; 3*y; 4*z] % Vetor coluna`
 
-As posições do vetor representam `x, y, z` respectivamente.
+As posições do vetor representam as direções `x, y, z` respectivamente.
 Para os propósitos das funções fornecidas por essa biblioteca a escolha de vetor linha ou vetor coluna é indiferente, ficando a critério do usuário.
 
 ## Mais links:
