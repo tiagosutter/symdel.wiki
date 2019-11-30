@@ -1,4 +1,4 @@
-## Instalação Octave
+## Instalação no Octave
 Na linha de comando do Octave executar:
 
 `pkg install https://github.com/tiagosutter/symdel/archive/v1.2.0.tar.gz`
