@@ -7,7 +7,7 @@ As funções divergente e rotacional operam sobre vetores, por isso é important
 
 Suponha o seguinte vetor
 
-![vetor_exemplo](https://raw.githubusercontent.com/tiagosutter/symdel/master/vetor_exemplo.gif)
+![img/vetor_exemplo](https://raw.githubusercontent.com/tiagosutter/symdel/master/vetor_exemplo.gif)
 
 Para declarar o mesmo vetor no MATLAB pode ser utilizado umas das opções abaixo
 
