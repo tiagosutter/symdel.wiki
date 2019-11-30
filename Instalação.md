@@ -2,11 +2,11 @@
 
 O pacote [Symbolic para GNU Octave](https://github.com/cbm755/octsympy) é requisito para essa biblioteca. Você pode utilizar o comando ver('symbolic') para saber a versão instalada.
 
-Na linha de comando do Octave executar:
+Para instalar o symdel executar na linha de comando do Octave:
 
 `pkg install https://github.com/tiagosutter/symdel/archive/v1.2.0.tar.gz`
 
-Lembrando que no Octave é necessário carregaro os pacotes que serão utilizado, para carregar a biblioteca use
+Lembrando que no Octave é necessário carregar os pacotes que serão utilizado, para carregar a biblioteca use
 
 `pkg load symdel`
 
