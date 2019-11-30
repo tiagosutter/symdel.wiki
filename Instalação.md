@@ -14,7 +14,7 @@ Após baixar o arquivo pode-se arrastar `symdel.mltbx` para a linha de comando d
 
 Existem ainda outras opções, como usar o comando `uiopen([caminho])`, passando como parâmetro o caminho para o arquivo `symdel.mltbx`
 
-### Posso ver o que tem dentro do arquivo .mltbx?
+### Posso ver o que tem dentro do arquivo .mltbx para MATLAB?
 Sim, o arquivo .mltbx não é nada além de um .zip com arquivos de código e de informação, então basta descompactar para ver os arquivos, ou então renomear de `symdel.mltbx` para `symdel.zip` \** e abrir.
 
 ***
