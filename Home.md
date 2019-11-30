@@ -9,7 +9,12 @@ Suponha o seguinte vetor
 
 ![vetor_exemplo](https://raw.githubusercontent.com/tiagosutter/symdel/master/img/vetor_exemplo.gif)
 
-Para declarar o mesmo vetor no MATLAB pode ser utilizado umas das opções abaixo
+Primeiramente é necessário definir os símbolos que vão ser utilizados, nesse caso, x, y e z. Para isso utilize
+`syms x y z`
+
+> Lembrando que em **Octave** é necessário carregar antes a biblioteca Symbolic com `pkg load symbolic`
+
+Para declarar o mesmo vetor no MATLAB/Octave pode ser utilizado umas das opções abaixo
 
 `vetor = [2*x 3*y 4*z]   % Vetor linha`
 
