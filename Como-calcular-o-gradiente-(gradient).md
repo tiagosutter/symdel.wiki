@@ -12,7 +12,7 @@ syms x y z
 f = 3*x + 2*y + z;
 
 % Calulo do gradiente, armazenado na variável grad
-grad = sym_gradient(f, [x y z], 'cartesian');
+grad = sym_gradient(f, [x y z], 'cartesian')
 ```
 
 ## Em coordenadas cilíndricas
