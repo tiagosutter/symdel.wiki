@@ -12,7 +12,7 @@ syms x y z
 V = [3*x^2; 2*y*z; z*x];
 
 % Calcula o rotacional, armazenado-o na variável symCurl 
-symCurl = sym_curl(V, [x y z], 'cartesian');
+symCurl = sym_curl(V, [x y z], 'cartesian')
 ```
 
 ## Em coordenadas cilíndricas
