@@ -36,5 +36,5 @@ syms r theta phi
 V = r^(1/2);
 
 % Calulo do gradiente, armazenado na variável grad
-grad = sym_gradient(V, [rho phi z], 'spherical')
+grad = sym_gradient(V, [r theta phi], 'spherical')
 ```
