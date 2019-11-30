@@ -1,3 +1,13 @@
+## Instalação Octave
+Na linha de comando do Octave executar:
+
+`pkg install https://github.com/tiagosutter/symdel/archive/v1.2.0.tar.gz`
+
+Lembrando que no Octave é necessário carregaro os pacotes que serão utilizado, para carregar a biblioteca use
+
+`pkg load symdel`
+
+## Instalação no MATLAB
 Atualmente a forma mais conveniente de fazer a instalação é através [do arquivo symdel.mltbx](https://github.com/tiagosutter/symdel/releases/tag/v1.1.0).
 
 Após baixar o arquivo pode-se arrastar `symdel.mltbx` para a linha de comando do MATLAB, soltar e depois clicar em _Install_, ou então navegar para a basta onde o arquivo foi baixado através do MATLAB, e dar duplo clique no arquivo `symdel.mltbx`, e depois clicar em _Install_. \*
