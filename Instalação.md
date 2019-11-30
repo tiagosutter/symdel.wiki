@@ -1,6 +1,8 @@
 ## Instalação no Octave
 
-O pacote [Symbolic para GNU Octave](https://github.com/cbm755/octsympy) é requisito para essa biblioteca. Você pode utilizar o comando ver('symbolic') para saber a versão instalada.
+O pacote [Symbolic para GNU Octave](https://github.com/cbm755/octsympy) é requisito para essa biblioteca. Você pode utilizar o comando ver('symbolic') para saber a versão instalada. O pacote pode ser instalado utilizando:
+
+`pkg install -forge symbolic`
 
 Para instalar o symdel executar na linha de comando do Octave:
 
@@ -9,6 +11,9 @@ Para instalar o symdel executar na linha de comando do Octave:
 Lembrando que no Octave é necessário carregar os pacotes que serão utilizado, para carregar a biblioteca use
 
 `pkg load symdel`
+
+* O pacote Symbolic para Octave depende do Python e do Sympy instalados. Para mais informações veja as instruções para o seu sistema operacional no repositório do [pacote Symbolic para GNU Octave](https://github.com/cbm755/octsympy).
+ Para Windows existe uma opção que já vem com o Python e o Sympy (mas nada impede de baixar Python e instalar o Sympy).
 
 ## Instalação no MATLAB
 Symbolic Toolbox é requisito utilizar essa biblioteca. Você pode usar o comando `ver('symbolic')` para saber a versão dessa toolbox instalada. Pode ver uma lista das toolbox instaladas utilizando o comando `ver`
