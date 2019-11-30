@@ -1,3 +1,5 @@
+Lembrando que antes de utilizar as funções no Octave é necessário carregar o pacote symdel, utilizando `pkg load symdel`
+
 Os símbolos podem ter qualquer nome, eles devem ser passados para a função `sym_divergence` no segundo argumento.
 Então para o caso onde os símbolos usados para o sistema **esférico** são, por exemplo, `r`, `t` (ao invés de theta) e `fi` (ao invés de phi), a função deve ser chamada como `sym_divergence(V, [r t fi], 'spherical')`
 
