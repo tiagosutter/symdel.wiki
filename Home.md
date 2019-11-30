@@ -25,6 +25,8 @@ Para declarar o mesmo vetor no MATLAB/Octave pode ser utilizado umas das opçõe
 As posições do vetor representam as direções `x, y, z` respectivamente.
 Para os propósitos das funções fornecidas por essa biblioteca a escolha de vetor linha ou vetor coluna é indiferente, ficando a critério do usuário.
 
+Lembrando que antes de utilizar as funções no Octave é necessário carregar o pacote symdel, utilizando `pkg load symdel`
+
 ## Mais links:
 
 ### [Como fazer a instalação](https://github.com/tiagosutter/symdel/wiki/Instala%C3%A7%C3%A3o-como-toolbox)
