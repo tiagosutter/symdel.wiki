@@ -12,7 +12,7 @@ Suponha o seguinte vetor
 Primeiramente é necessário definir os símbolos que vão ser utilizados, nesse caso, x, y e z. Para isso utilize
 `syms x y z`
 
-> Lembrando que em **Octave** é necessário carregar antes a biblioteca Symbolic com `pkg load symbolic`
+> Lembrando que em **Octave** é necessário carregar antes a biblioteca Symbolic com `pkg load symbolic` para poder usar syms
 
 Para declarar o mesmo vetor no MATLAB/Octave pode ser utilizado umas das opções abaixo
 
