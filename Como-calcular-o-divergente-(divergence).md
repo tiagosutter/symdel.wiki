@@ -12,7 +12,7 @@ syms x y z
 V = [3*x; 2*y; z];
 
 % Calcula o divergente, armazenado-o na variável div
-div = sym_divergence(V, [x y z], 'cartesian');
+div = sym_divergence(V, [x y z], 'cartesian')
 ```
 
 ## Em coordenadas cilíndricas
